@@ -97,40 +97,40 @@ dialog img{display:block;height:min(58dvh,600px);max-width:100%;aspect-ratio:9/1
 {
 // Hazır maddeler: kimlik -> [Türkçe, English]. Kayıtta kimlik durur, metin seçili dilden gelir.
 const base={
-  city:['Yeni bir şehir gördüm','Saw a new city'],
-  solo:['Tek başıma yola çıktım','Took a trip alone'],
-  sunrise:['Güneşin doğuşunu izledim','Watched the sunrise'],
-  sea:['Denize girdim','Swam in the sea'],
-  stars:['Yıldızların altında uyudum','Slept under the stars'],
-  flight:['Uçağa bindim','Took a flight'],
-  binge:['Bir günde dizi bitirdim','Binged a show in a day'],
-  books:['Üç kitap okudum','Read three books'],
-  music:['Canlı müzik dinledim','Heard live music'],
-  game:['Bir oyunu bitirdim','Finished a game'],
-  museum:['Müze gezdim','Visited a museum'],
-  peace:['Küs olduğumla barıştım','Made up with someone'],
-  friends:['Yeni dostlar edindim','Made new friends'],
+  drunk:['Sarhoş oldum','Got drunk'],
+  solo:['Tek başıma seyahat ettim','Traveled alone'],
+  food:['Yeni yemekler denedim','Tried new foods'],
+  friends:['Yeni arkadaşlar edindim','Made new friends'],
+  awake:['24 saat uyanık kaldım','Stayed awake for 24 hours'],
   love:['Âşık oldum','Fell in love'],
+  book:['Bir kitap bitirdim','Finished a book'],
+  concert:['Konsere gittim','Went to a concert'],
+  weight:['Kilo verdim','Lost weight'],
+  hobby:['Yeni bir hobi buldum','Found a new hobby'],
+  place:['Yeni bir yere gittim','Went somewhere new'],
+  loss:['Özel birini kaybettim','Lost someone special'],
+  decision:['Büyük bir karar aldım','Made a big decision'],
+  dream:['Hayalimdeki şeyi aldım','Bought my dream item'],
+  skills:['Yeni beceriler öğrendim','Learned new skills'],
+  karaoke:['Karaokeye gittim','Went to karaoke'],
+  grief:['Yas tuttum','Grieved'],
+  exam:['Sınav için ağladım','Cried over an exam'],
+  sunset:['Gün batımını izledim','Watched the sunset'],
+  beach:['Sahile gittim','Went to the beach'],
   heart:['Kalbim kırıldı','Got my heart broken'],
-  move:['İlk adımı ben attım','Made the first move'],
-  laugh:['Gülmekten ağladım','Laughed until I cried'],
-  surprise:['Birine sürpriz yaptım','Surprised someone'],
-  family:['Aileme vakit ayırdım','Made time for family'],
-  job:['Yeni bir işe başladım','Started a new job'],
-  exam:['Zor bir sınavı geçtim','Passed a tough exam'],
-  project:['Kendi projemi yaptım','Built my own project'],
-  tongue:['Yeni bir dile başladım','Started a new language'],
-  money:['Para biriktirdim','Saved some money'],
-  no:['Hayır demeyi öğrendim','Learned to say no'],
-  sport:['Düzenli spor yaptım','Worked out regularly'],
-  habit:['Kötü bir huyu bıraktım','Quit a bad habit'],
-  hair:['Saçımı değiştirdim','Changed my hair'],
-  offline:['Bir gün telefonsuz kaldım','Went a day phone-free'],
-  night:['Sabaha kadar uyumadım','Stayed up all night'],
-  cook:['Yeni bir tarif denedim','Tried a new recipe'],
-  plant:['Bir bitki büyüttüm','Kept a plant alive'],
-  stray:['Sokak hayvanı besledim','Fed a stray animal'],
-  fear:['Bir korkumu yendim','Faced a fear']
+  hike:['Doğa yürüyüşü yaptım','Went on a hike'],
+  cook:['Yemek yapmayı öğrendim','Learned to cook'],
+  job:['Yeni bir işe girdim','Started a new job'],
+  match:['Maç izledim','Watched a match'],
+  gym:['Spor salonuna gittim','Went to the gym'],
+  hair:['Saçımı boyadım','Dyed my hair'],
+  crush:['Birinden hoşlandım','Had a crush'],
+  again:['Kalbim yine kırıldı','Heart broken again'],
+  piercing:['Piercing yaptırdım','Got a piercing'],
+  cinema:['Sinemaya tek gittim','Went to the movies alone'],
+  insecure:['Özgüvensiz hissettim','Felt insecure'],
+  shoes:['Yeni ayakkabı aldım','Bought new shoes'],
+  skip:['Dersi astım','Skipped class']
 };
 const words={
   title:['Bu yıl yaptıklarım','What I did this year'],
@@ -171,7 +171,7 @@ const words={
   started:['İndirme başladı. Başlamadıysa görsele basılı tutup kaydet.','Download started. If not, press and hold the image to save it.'],
   file:['bu-yil-yaptiklarim.png','what-i-did-this-year.png']
 };
-const KEY='bu-yil-yaptiklarim',MAX=60,$=i=>document.getElementById(i);
+const KEY='this-year',MAX=60,$=i=>document.getElementById(i);
 const skins=[[['Gece','Night'],'#262b3a','#10121a','#14264a','#0a0e1c'],[['Gün batımı','Sunset'],'#5b2a5e','#8f2f55','#b5442f','#4a1630'],[['Okyanus','Ocean'],'#0b4a5e','#073042','#0a5c73','#04202d'],[['Orman','Forest'],'#2c4a2f','#14291b','#2f5a3c','#0b1a11'],[['Gül','Rose'],'#7d2748','#4a1430','#96365c','#2e0b1d'],[['Mor','Purple'],'#40307a','#231a4d','#5a3a94','#150f33'],[['Kor','Ember'],'#6b1f14','#2a0d0a','#8a3414','#1a0705'],[['Siyah','Black'],'#2b2b2b','#111111','#1f1f1f','#000000']];
 const list=$('list'),text=$('text'),dlg=$('dlg'),note=$('note');
 const fresh=()=>Object.keys(base).map(k=>({k,on:false}));
