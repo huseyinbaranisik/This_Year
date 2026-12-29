@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Bu yıl yaptıklarım</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Bu yıl yaptıklarını işaretle, kendi maddelerini ekle, sonucu hikâye boyutunda görsel olarak indir.">
+<meta name="theme-color" content="#10121a">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Bu yıl yaptıklarım">
+<meta property="og:description" content="Bu yıl yaptıklarını işaretle, kendi maddelerini ekle, sonucu hikâye boyutunda görsel olarak indir.">
+<meta property="og:url" content="https://huseyinbaranisik.github.io/This_Year/">
+<meta property="og:image" content="https://huseyinbaranisik.github.io/This_Year/docs/hero.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2314264a'/%3E%3Cpath d='M8 17l6 6L25 10' fill='none' stroke='%23fff' stroke-width='4'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:"Cormorant Garamond";font-weight:600;font-display:swap;src:url(fonts/cormorant-garamond-latin-600-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Cormorant Garamond";font-weight:600;font-display:swap;src:url(fonts/cormorant-garamond-latin-ext-600-normal.woff2) format("woff2");unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+02BD-02C5,U+02C7-02CC,U+1E00-1E9F,U+1EF2-1EFF,U+20A0-20AB,U+20AD-20C0}
+@font-face{font-family:"Montserrat";font-weight:400;font-display:swap;src:url(fonts/montserrat-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Montserrat";font-weight:400;font-display:swap;src:url(fonts/montserrat-latin-ext-400-normal.woff2) format("woff2");unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+02BD-02C5,U+02C7-02CC,U+1E00-1E9F,U+1EF2-1EFF,U+20A0-20AB,U+20AD-20C0}
+@font-face{font-family:"Montserrat";font-weight:600;font-display:swap;src:url(fonts/montserrat-latin-600-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Montserrat";font-weight:600;font-display:swap;src:url(fonts/montserrat-latin-ext-600-normal.woff2) format("woff2");unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+02BD-02C5,U+02C7-02CC,U+1E00-1E9F,U+1EF2-1EFF,U+20A0-20AB,U+20AD-20C0}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{--a:#262b3a;--b:#10121a;--c:#14264a;--d:#0a0e1c;margin:0;color-scheme:dark;background:var(--b);color:#f3f4f8;font:14px/1.2 Montserrat,system-ui,sans-serif}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(168deg,var(--a) 0,var(--b) 38%,var(--c) 68%,var(--d) 100%)}
+main{max-width:640px;min-height:100%;margin:auto;padding:20px 16px 0;display:flex;flex-direction:column}
+h1{margin:0 0 12px;text-align:center;font:600 clamp(32px,9vw,46px)/1.05 "Cormorant Garamond",Georgia,serif}
+button,input{font:inherit;color:inherit}
+button{min-height:44px;cursor:pointer;touch-action:manipulation}
+:focus-visible{outline:2px solid #9db8ff;outline-offset:3px}
+[hidden]{display:none!important}
+.link{padding:0 6px;border:0;background:none;color:#ffffffe0;text-decoration:underline;text-underline-offset:4px}
+.main{padding:0 20px;border:0;border-radius:4px;background:#fff;color:var(--d);font-weight:600;font-size:16px}
+.main:disabled{opacity:.5;cursor:default}
+.line{padding:0 16px;border:1.5px solid #dfe3ef;border-radius:4px;background:none}
+header{position:relative;padding:0 40px}
+#gear{position:absolute;top:-6px;right:-10px;width:44px;height:44px;padding:11px;border:0;background:none}
+#gear svg{display:block;width:22px;height:22px}
+#list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:minmax(40px,auto);grid-auto-flow:column;column-gap:10px}
+#list div{display:flex;align-items:center}
+label{flex:1;align-self:stretch;display:flex;align-items:center;gap:9px;cursor:pointer;overflow-wrap:anywhere;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+[type=checkbox]{appearance:none;-webkit-appearance:none;flex:none;width:21px;height:21px;margin:0;border:1.5px solid #dfe3ef;border-radius:2px;display:grid;place-items:center;cursor:pointer}
+[type=checkbox]:checked{background:#fff;border-color:#fff}
+[type=checkbox]:checked::after{content:"";width:6px;height:12px;margin-top:-3px;border:solid var(--d);border-width:0 2.5px 2.5px 0;transform:rotate(45deg)}
+:checked+span{font-weight:600}
+.del{flex:none;width:40px;min-height:40px;border:0;background:none;color:#fff;font-size:22px}
+form{display:flex;gap:8px;margin:14px 0 18px}
+#text{flex:1;height:44px;padding:0 12px;border:1.5px solid #ffffff90;border-radius:4px;background:#0006;font-size:16px}
+#text::placeholder{color:#ffffffc8}
+#say{display:flex;align-items:center;justify-content:center;gap:6px;flex:1 0 100%;font-size:13px}
+#msg{margin:0}
+.bar{position:sticky;bottom:0;margin:auto -16px 0;padding:10px 16px 14px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0 12px;background:var(--d)}
+#count{font-size:18px;font-weight:600}
+dialog{width:min(420px,calc(100vw - 24px));max-height:calc(100dvh - 24px);padding:14px;border:1px solid #ffffff40;border-radius:8px;background:var(--d);color:inherit}
+dialog::backdrop{background:#000b}
+dialog img{display:block;height:min(58dvh,600px);max-width:100%;aspect-ratio:9/16;object-fit:contain;margin:12px auto}
+.row{display:flex;gap:8px}.row button{flex:1;padding:0 8px}
+[aria-pressed=true]{background:#fff;color:var(--d)}
+#note{margin:10px 0 0;text-align:center;font-size:13px;line-height:1.4;color:#ffffffe0}
+#set h2{margin:0 0 10px;font-size:16px}
+#bgs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-bottom:14px}
+#bgs button{height:76px;padding:0;border:1.5px solid #ffffff50;border-radius:6px}
+#bgs [aria-pressed=true]{border:3px solid #fff}
+.menu button{display:block;width:100%;border:0;border-top:1px solid #ffffff30;background:none;text-align:left;padding:0 2px;font-size:16px}
+#shut{width:100%;margin-top:6px}
+#empty{margin:24px 0;text-align:center;color:#ffffffe0}
+#bar{position:absolute;inset:0 0 auto;height:3px;background:#ffffff26}
+#bar i{display:block;height:100%;background:#fff;transform-origin:left;transform:scaleX(0);transition:transform .25s ease-out}
+#pic:not([src]){visibility:hidden}
+@media (hover:hover){label:hover [type=checkbox]:not(:checked){background:#ffffff26}.link:hover{color:#fff}.line:hover:not([aria-pressed=true]),.menu button:hover{background:#ffffff1a}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<header><h1>Bu yıl yaptıklarım</h1><button id="gear" type="button" aria-label="Ayarlar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path id="cog"/><circle cx="12" cy="12" r="3.2"/></svg></button></header>
+<div id="list"></div>
+<p id="empty" hidden>Liste boş. Aşağıdan bir madde ekle.</p>
+<noscript><p>Bu sayfanın çalışması için JavaScript açık olmalı.</p></noscript>
+<form id="add"><input id="text" maxlength="40" autocomplete="off" enterkeyhint="done" placeholder="Kendi maddeni yaz" aria-label="Kendi maddeni yaz"><button class="line">Ekle</button></form>
+<div class="bar"><div id="bar" aria-hidden="true"><i></i></div><div id="say"><p id="msg" role="status"></p><button id="undo" type="button" class="link" hidden>Geri al</button></div><span id="count"></span><button id="make" type="button" class="main">Görsel oluştur</button><button id="done" type="button" class="main" hidden>Bitti</button></div>
+</main>
+<dialog id="set" aria-label="Ayarlar">
+<h2>Arka plan</h2><div id="bgs"></div>
+<div class="menu"><button id="edit" type="button">Madde sil</button><button id="clear" type="button">Tıkları temizle</button><button id="reset" type="button">Baştaki listeye dön</button></div>
+<button id="shut" type="button" class="line">Kapat</button>
+</dialog>
+<dialog id="dlg" aria-label="Sonuç görseli">
+<div class="row"><button id="all" type="button" class="line" aria-pressed="true">Tüm liste</button><button id="only" type="button" class="line" aria-pressed="false">Sadece yaptıklarım</button></div>
+<img id="pic" alt="Listenin görseli">
+<div class="row"><button id="close" type="button" class="line">Kapat</button><button id="share" type="button" class="line" hidden>Paylaş</button><button id="save" type="button" class="main">İndir</button></div>
+<p id="note" role="status"></p>
+</dialog>
+<script>
+{
+const base=["Sarhoş oldum","Tek başıma seyahat ettim","Yeni yemekler denedim","Yeni arkadaşlar edindim","24 saat uyanık kaldım","Âşık oldum","Bir kitap bitirdim","Konsere gittim","Kilo verdim","Yeni bir hobi buldum","Yeni bir yere gittim","Özel birini kaybettim","Büyük bir karar aldım","Hayalimdeki şeyi aldım","Yeni beceriler öğrendim","Karaokeye gittim","Yas tuttum",
+"Sınav için ağladım","Gün batımını izledim","Sahile gittim","Kalbim kırıldı","Doğa yürüyüşü yaptım","Yemek yapmayı öğrendim","Yeni bir işe girdim","Maç izledim","Spor salonuna gittim","Saçımı boyadım","Birinden hoşlandım","Kalbim yine kırıldı","Piercing yaptırdım","Sinemaya tek gittim","Özgüvensiz hissettim","Yeni ayakkabı aldım","Dersi astım"];
+const KEY='bu-yil-yaptiklarim',MAX=60,$=i=>document.getElementById(i);
+const skins=[['Gece','#262b3a','#10121a','#14264a','#0a0e1c'],['Gün batımı','#5b2a5e','#8f2f55','#b5442f','#4a1630'],['Okyanus','#0b4a5e','#073042','#0a5c73','#04202d'],['Orman','#2c4a2f','#14291b','#2f5a3c','#0b1a11'],['Gül','#7d2748','#4a1430','#96365c','#2e0b1d'],['Mor','#40307a','#231a4d','#5a3a94','#150f33'],['Kor','#6b1f14','#2a0d0a','#8a3414','#1a0705'],['Siyah','#2b2b2b','#111111','#1f1f1f','#000000']];
+const list=$('list'),text=$('text'),dlg=$('dlg'),note=$('note');
+const fresh=()=>base.map((t,i)=>({t,on:false}));
+let skin=0,wait=2500,items=fresh(),old=null,editing=false,only=false,blob=null,downloads=null,job=0,warned=false;
+
+const load=s=>{
+  if(skins[s?.skin])skin=s.skin;
+  if(Array.isArray(s))items=fresh().map((x,i)=>({...x,on:s.includes(i)})); // ilk sürümün kaydı
+  else if(Array.isArray(s?.items))items=s.items.filter(x=>typeof x?.t==='string'&&x.t.trim()).slice(0,MAX).map(x=>({t:x.t.slice(0,40),on:!!x.on}));
+};
+const store=()=>{try{localStorage.setItem(KEY,JSON.stringify({items,skin}))}catch(e){if(!warned){warned=true;$('msg').textContent='Tarayıcı kaydı kapalı. Sayfayı kapatırsan işaretlerin silinir.'}}};
+const info=()=>{const n=items.filter(x=>x.on).length;$('count').textContent=`${n} / ${items.length}`;$('bar').firstChild.style.transform=`scaleX(${items.length?n/items.length:0})`;$('empty').hidden=!!items.length;$('undo').hidden=!old;$('make').hidden=editing;$('done').hidden=!editing};
+const draw=()=>{
+  list.style.gridTemplateRows=`repeat(${Math.max(1,Math.ceil(items.length/2))},minmax(40px,auto))`;
+  list.replaceChildren(...items.map((x,i)=>{
+    const d=document.createElement('div'),l=document.createElement('label'),c=document.createElement('input'),s=document.createElement('span');
+    c.type='checkbox';c.id='m'+i;c.checked=x.on;s.textContent=x.t;l.append(c,s);d.append(l);
+    c.onchange=()=>{x.on=c.checked;old=null;$('msg').textContent='';store();info()};
+    if(editing){const b=document.createElement('button');b.type='button';b.className='del';b.textContent='×';b.setAttribute('aria-label',x.t+' maddesini sil');b.onclick=()=>{change(()=>items.splice(i,1),'Madde silindi.');const n=list.querySelectorAll('.del');(n[Math.min(i,n.length-1)]||$('done')).focus()};d.append(b)}
+    return d}));
+  info();
+};
+const change=(f,m='')=>{old=items.map(x=>({...x}));f();$('msg').textContent=m;store();draw()};
+
+$('add').onsubmit=e=>{
+  e.preventDefault();
+  const t=text.value.trim().replace(/\s+/g,' ');
+  if(!t)return text.focus();
+  const low=t.toLocaleLowerCase('tr');
+  if(items.some(x=>x.t.toLocaleLowerCase('tr')===low))return $('msg').textContent='Bu madde listede zaten var.';
+  if(items.length>=MAX)return $('msg').textContent=`En fazla ${MAX} madde olabilir. Önce birini sil.`;
+  change(()=>items.push({t,on:true}));old=null;info();text.value='';
+};
+const dress=()=>{
+  'abcd'.split('').forEach((k,i)=>document.body.style.setProperty('--'+k,skins[skin][i+1]));
+  [...$('bgs').children].forEach((b,i)=>b.setAttribute('aria-pressed',i===skin));
+};
+$('bgs').append(...skins.map(([n,a,b,c,d],i)=>{
+  const e=document.createElement('button');e.type='button';e.title=n;e.setAttribute('aria-label',n);
+  e.style.background=`linear-gradient(168deg,${a},${b} 38%,${c} 68%,${d})`;
+  e.onclick=()=>{skin=i;dress();store()};return e}));
+$('cog').setAttribute('d',Array.from({length:32},(_,i)=>{const r=i%4<2?10.3:7.6,t=(i+(i%2?-.2:.2))*Math.PI/16;return (i?'L':'M')+(12+r*Math.cos(t)).toFixed(2)+' '+(12+r*Math.sin(t)).toFixed(2)}).join('')+'Z');
+const set=$('set');
+$('gear').onclick=()=>set.showModal();
+$('shut').onclick=()=>set.close();
+[set,dlg].forEach(d=>d.addEventListener('click',e=>{const b=d.getBoundingClientRect();if(e.target===d&&(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom))d.close()}));
+$('edit').onclick=()=>{editing=true;old=null;$('msg').textContent='Silmek istediğin maddenin yanındaki × işaretine bas.';set.close();draw()};
+$('done').onclick=()=>{editing=false;old=null;$('msg').textContent='';draw()};
+$('clear').onclick=()=>{set.close();change(()=>items.forEach(x=>x.on=false),'Tıklar temizlendi.')};
+$('reset').onclick=()=>{set.close();change(()=>items=fresh(),'Baştaki listeye dönüldü.')};
+$('undo').onclick=()=>{if(old){items=old;old=null;$('msg').textContent='';store();draw();(list.querySelector('.del')||$('make')).focus()}};
+addEventListener('storage',e=>{ // başka sekmedeki değişiklik
+  if(e.key!==KEY||!e.newValue)return;
+  try{load(JSON.parse(e.newValue));old=null;$('msg').textContent='';dress();draw()}catch(e){}
+});
+
+const W=1080,H=1920,SANS='Montserrat,system-ui,sans-serif';
+const render=async()=>{
+  const me=++job;blob=null;$('save').disabled=$('share').disabled=true;
+  $('all').setAttribute('aria-pressed',!only);$('only').setAttribute('aria-pressed',only);
+  const show=only?items.filter(x=>x.on):items,all=show.map(x=>x.t).join('')+'Bu yıl yaptıklarım';
+  const fonts=['600 100px "Cormorant Garamond"','400 34px Montserrat','600 34px Montserrat'].map(f=>document.fonts.load(f,all));
+  await Promise.race([Promise.allSettled(fonts),new Promise(r=>setTimeout(r,wait))]);wait=300;
+  if(me!==job)return;
+  const cv=document.createElement('canvas');cv.width=W;cv.height=H;
+  const g=cv.getContext('2d'),bg=g.createLinearGradient(300,0,780,H);
+  [0,.38,.68,1].map((p,i)=>[p,skins[skin][i+1]]).forEach(a=>bg.addColorStop(...a));
+  g.fillStyle=bg;g.fillRect(0,0,W,H);
+  g.fillStyle='#fff';g.textAlign='center';g.textBaseline='middle';
+  g.font='600 104px "Cormorant Garamond",Georgia,serif';g.fillText('Bu yıl yaptıklarım',W/2,270);
+  g.textAlign='left';
+  const cols=show.length>14?2:1,rows=Math.max(1,Math.ceil(show.length/cols));
+  const top=370,room=1290,rh=Math.min(room/rows,cols===1?100:78),y0=top+(room-rh*rows)/2;
+  const fs=Math.min(cols===1?46:33,rh*.62),box=fs*1.25,gap=fs*.6,cw=cols===1?W-200:460;
+  g.font=`600 ${fs}px ${SANS}`;
+  const wide=Math.min(cw,Math.max(0,...show.map(x=>g.measureText(x.t).width))+box+gap);
+  show.forEach((x,i)=>{
+    const c=Math.floor(i/rows),X=cols===1?(W-wide)/2:60+c*(cw+40),Y=y0+(i%rows+.5)*rh,b=Y-box/2;
+    g.lineWidth=3;g.strokeStyle=g.fillStyle='#fff';
+    if(x.on){
+      g.fillRect(X,b,box,box);g.strokeStyle=skins[skin][4];g.lineWidth=box*.13;
+      g.beginPath();g.moveTo(X+box*.22,b+box*.52);g.lineTo(X+box*.43,b+box*.73);g.lineTo(X+box*.79,b+box*.28);g.stroke();
+    }else g.strokeRect(X+1.5,b+1.5,box-3,box-3);
+    const weight=x.on?600:400,max=cw-box-gap;
+    g.font=`${weight} ${fs}px ${SANS}`;
+    const w=g.measureText(x.t).width;
+    if(w>max)g.font=`${weight} ${fs*max/w}px ${SANS}`;
+    g.fillStyle=x.on?'#fff':'#ffffffdd';g.fillText(x.t,X+box+gap,Y+fs*.04);
+  });
+  g.textAlign='center';g.fillStyle='#fff';
+  if(!show.length){g.font=`400 40px ${SANS}`;g.fillText('Henüz tık atılmadı',W/2,960)}
+  g.font=`600 44px ${SANS}`;g.fillText(`${items.filter(x=>x.on).length} / ${items.length}`,W/2,1735);
+  const src=cv.toDataURL('image/png');
+  blob=new Blob([Uint8Array.from(atob(src.split(',')[1]),c=>c.charCodeAt(0))],{type:'image/png'});
+  $('pic').src=src;$('save').disabled=$('share').disabled=false;
+};
+const paint=()=>render().catch(()=>{note.textContent='Görsel oluşturulamadı. Pencereyi kapatıp yeniden dene.'});
+const NAME='bu-yil-yaptiklarim.png',png=()=>new File([blob],NAME,{type:'image/png'});
+let canShare=false;
+try{canShare=!!navigator.canShare?.({files:[new File([''],NAME,{type:'image/png'})]})}catch(e){}
+$('share').hidden=!canShare;
+$('make').onclick=()=>{note.textContent='';$('pic').removeAttribute('src');dlg.showModal();paint()};
+$('all').onclick=()=>{only=false;paint()};
+$('only').onclick=()=>{only=true;paint()};
+$('close').onclick=()=>dlg.close();
+$('share').onclick=async()=>{
+  if(!blob)return;
+  try{await navigator.share({files:[png()]})}
+  catch(e){if(e?.name!=='AbortError')note.textContent='Paylaşılamadı. İndirmeyi dene.'}
+};
+$('save').onclick=async()=>{
+  if(!blob)return;
+  if(downloads){ // Claude içinde açıldıysa
+    try{await downloads.save({filename:NAME,data:blob});note.textContent='Görsel kaydedildi.'}
+    catch(e){note.textContent=e?.code==='declined'?'Kaydetme iptal edildi.':e?.code==='rate_limited'?'Biraz bekleyip yeniden dene.':'Burada indirilemedi. Görsele basılı tut ya da ekran görüntüsü al.'}
+    return;
+  }
+  const a=document.createElement('a'),url=URL.createObjectURL(blob);
+  a.href=url;a.download=NAME;document.body.append(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),60000);
+  note.textContent='İndirme başladı. Başlamadıysa görsele basılı tutup kaydet.';
+};
+
+try{load(JSON.parse(localStorage.getItem(KEY)))}catch(e){}
+dress();draw();
+const hot=window.claude?.hot;
+hot?.snapshot?.(()=>({items,skin,draft:text.value}));
+hot?.ready?.(d=>{if(d?.items){load(d);dress();draw()}if(d?.draft)text.value=d.draft});
+window.claude?.use?.('downloads').then(d=>{downloads=d}).catch(()=>{});
+}
+</script>
+</body>
+</html>
